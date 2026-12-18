@@ -3,153 +3,143 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Nutritious Skincare · Three emails, redesigned</title>
+<title>Proposal for Nutritious Skincare</title>
 <meta name="robots" content="noindex">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#FBF8F3;--ink:#38383B;--blush:#E8CBBB;--pale:#F6EAE3;--acc:#A65F4E;--mute:#6B6B6E}
+:root{--bg:#FAF7F3;--ink:#111;--mute:#6f6a66;--line:#e7e1da;--soft:#F2EDE7}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;font-weight:700;line-height:1.02;margin:0 0 14px;text-wrap:balance}
-p{margin:0 0 14px;text-wrap:pretty}
-.in{max-width:1140px;margin:0 auto;padding:0 22px}
-section{padding:80px 0}
-.h2{font-size:clamp(36px,4.6vw,52px)}
-.btn{display:inline-block;background:var(--acc);color:#fff;border-radius:999px;padding:17px 34px;font-weight:700;text-decoration:none}
-@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "DM Sans",sans-serif;overflow-x:clip}
+h1,h2{font-weight:300;letter-spacing:-.03em;line-height:1.08;margin:0}
+h3{font-weight:500;font-size:18px;margin:0 0 6px}
+p{margin:0}
+.in{max-width:900px;margin:0 auto;padding:0 20px}
+.lab{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--mute);margin-bottom:10px}
+section{padding:70px 0;border-bottom:1px solid var(--line)}
+h2{font-size:clamp(30px,4vw,38px);margin-bottom:34px}
+.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.box{background:#fff;border:1px solid var(--line);padding:26px 22px}
+.num{font-size:12px;letter-spacing:.08em;margin-bottom:14px}
+.num:before{content:"⬡ "}
+.box p{color:var(--mute);font-size:15px}
+@media(max-width:760px){.g3{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
 
 <style>
-.hero{background:linear-gradient(var(--blush) 78%,var(--bg) 78%);padding:64px 0 0}
-.hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:end}
-.hero h1{font-size:clamp(44px,6.2vw,76px)}
-.hero p{font-size:19px;max-width:30em}
-.by{margin:26px 0 70px;font-size:14px}
-.stack{position:relative;height:520px}
-.stack .mini{position:absolute;width:250px;height:470px;border-radius:18px;overflow:hidden;background:#fff;box-shadow:0 30px 60px -28px rgba(80,40,30,.5)}
-.stack .mini:nth-child(1){left:0;top:40px;transform:rotate(-5deg)}
-.stack .mini:nth-child(2){left:28%;top:0;z-index:2}
-.stack .mini:nth-child(3){right:0;top:50px;transform:rotate(5deg)}
-@media(max-width:860px){.hero .in{grid-template-columns:1fr}.stack{height:420px}.stack .mini{width:190px;height:380px}.by{margin-bottom:20px}}
+.top{display:flex;justify-content:space-between;align-items:center;padding:22px 0}
+.top img{height:30px}
+.top span{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+.hero{position:relative;height:min(600px,80vh);background:url("https://images.squarespace-cdn.com/content/v1/664d107f0f08e5667645796f/fa15c245-e28e-4ec2-85fa-7096c0889d43/Freckled+Glow+with+Golden+Serum.png?format=1500w") center 30%/cover;display:flex;align-items:flex-end;justify-content:center;text-align:center;color:#fff}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(transparent 30%,rgba(20,12,8,.72))}
+.hero .t{position:relative;padding:0 20px 64px;max-width:760px}
+.hero .lab{color:#fff}
+.hero h1{font-size:clamp(36px,5vw,56px);margin:6px 0 20px}
+.hero p{font-size:17px}
 </style>
-<header class="hero"><div class="in">
- <div>
-  <h1>Three emails for your list, ready to send</h1>
-  <p>Hi Tania. I subscribed to Nutritious and read the emails a new subscriber receives. Your products and your story deserve more room in the inbox, so I redesigned three of them in your brand.</p>
-  <a class="btn" href="#emails">See the three emails</a>
-  <p class="by">Gisele Cunha · Email designer</p>
- </div>
- <div class="stack" id="stack"></div>
+<div class="in top"><img src="https://images.squarespace-cdn.com/content/v1/664d107f0f08e5667645796f/1716326536009-JO38E8B1L8MC4SQ1LMG4/Nutritious+Skincare+logo+PNG.png?format=500w" alt="Nutritious Skincare"><span>Email proposal · by Gisele Cunha</span></div>
+<header class="hero"><div class="t">
+ <div class="lab">Prepared for Nutritious Skincare</div>
+ <h1>Three emails for your list,<br>already redesigned.</h1>
+ <p>I joined your list and read the emails a new subscriber gets.<br>Here is what those three emails could look like.</p>
 </div></header>
 
+<section><div class="in">
+ <div class="lab">What you have today</div>
+ <h2>The hard part is already done.</h2>
+ <div class="g3">
+  <div class="box"><div class="num">01</div><h3>A story people trust</h3><p>Tania's journey with sensitive skin is the reason behind every formula.</p></div>
+  <div class="box"><div class="num">02</div><h3>Customers love it</h3><p>5.0 on Google and real reviews, like Maria's words on the Neroli cream.</p></div>
+  <div class="box"><div class="num">03</div><h3>The list is growing</h3><p>A signup form with a FIRST10 offer is already bringing people in.</p></div>
+ </div>
+</div></section>
+
 <style>
-.good{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:30px}
-.good div{background:var(--pale);border-radius:24px;padding:28px}
-.good h3{font-size:28px}
-.good p{margin:0;color:var(--mute)}
-@media(max-width:860px){.good{grid-template-columns:1fr}}
+.c{text-align:center}
+.c h2{margin-bottom:14px}
+.sub{color:var(--mute);font-size:17px;margin-bottom:40px}
+.card{background:#fff;border:1px solid var(--line);padding:10px 10px 18px}
+.view{height:520px;overflow:hidden;position:relative}
+.sc{position:absolute;left:0;top:0;width:600px;transform-origin:0 0;transition:transform 6s ease-in-out}
+.sc iframe{width:600px;border:0;display:block;pointer-events:none}
+.card h3{margin:14px 4px 2px}
+.card p{color:var(--mute);font-size:14px;margin:0 4px}
 </style>
 <section><div class="in">
- <h2 class="h2">What you already have</h2>
- <p style="color:var(--mute);max-width:40em">The hard part is done. These are the pieces I built everything around.</p>
- <div class="good">
-  <div><h3>A founder's story</h3><p>Your journey with sensitive skin is the reason people trust the brand. It works best when it opens the first email.</p></div>
-  <div><h3>Real reviews</h3><p>Maria's words about the Neroli cream are specific and believable. They deserve a full section, not the bottom of the page.</p></div>
-  <div><h3>A clear offer</h3><p>FIRST10 is a great reason to buy now. It just needs to be the first thing a new subscriber sees.</p></div>
- </div>
+ <div class="c"><div class="lab">The preview</div><h2>Your three new emails.</h2><p class="sub">The three emails that turn a new subscriber into a first order.<br>Hover to scroll each one.</p></div>
+ <div class="g3" id="cards"></div>
 </div></section>
 
 <style>
-.prev{background:var(--blush)}
-.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px;margin-top:30px}
-.card .view{height:560px;border-radius:20px;overflow:hidden;background:#fff;position:relative;box-shadow:0 26px 50px -28px rgba(80,40,30,.45)}
-.mini .sc,.card .view .sc{position:absolute;left:0;top:0;width:600px;transform-origin:0 0;transition:transform 5s ease-in-out}
-.mini iframe,.card iframe{width:600px;border:0;display:block;pointer-events:none}
-.card h3{font-size:30px;margin:20px 0 4px}
-.card p{font-size:15px}
-.hint{font-size:14px}
-@media(max-width:860px){.cards{grid-template-columns:1fr}.card{max-width:380px;margin:0 auto;width:100%}}
-</style>
-<section class="prev" id="emails"><div class="in">
- <h2 class="h2">The three emails</h2>
- <p class="hint">Hover over each email (or tap it on your phone) to scroll through it.</p>
- <div class="cards" id="cards"></div>
-</div></section>
-
-<style>
-.ch{display:grid;gap:18px;margin-top:28px}
-.row{display:grid;grid-template-columns:200px repeat(3,minmax(0,1fr));gap:26px;background:var(--pale);padding:28px;border-radius:24px}
-.row h3{font-size:30px;margin:0}
-.row b{display:block;font-size:13px;color:var(--acc);margin-bottom:6px}
-.row p{font-size:15px;margin:0}
-@media(max-width:900px){.row{grid-template-columns:1fr;gap:14px}}
+.ch{background:#fff;border:1px solid var(--line);display:flex;flex-direction:column}
+.ch .p{padding:24px 22px}
+.ch .k{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--mute);margin:14px 0 6px}
+.ch .p>.k:first-of-type{margin-top:0}
+.ch .row{border-top:1px solid var(--line);padding-top:14px;margin-top:14px}
+.ch .t{color:var(--mute);font-size:15px}
+.ch .r{background:var(--soft);padding:20px 22px;margin-top:auto;border-top:1px solid var(--line)}
+.ch .r p{font-size:15px}
 </style>
 <section><div class="in">
- <h2 class="h2">What changes in each email</h2>
- <div class="ch" id="ch"></div>
+ <div class="lab">What changes</div>
+ <h2>What changes in each email.</h2>
+ <div class="g3" id="ch"></div>
 </div></section>
 
-<style>
-.how{background:var(--acc);color:#fff}
-.how .g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:28px}
-.how .g div{background:rgba(255,255,255,.1);border-radius:24px;padding:28px}
-.how h3{font-size:28px}
-.how p{margin:0;color:#f6e7e1}
-@media(max-width:860px){.how .g{grid-template-columns:1fr}}
-</style>
-<section class="how"><div class="in">
- <h2 class="h2">What you get</h2>
- <div class="g">
-  <div><h3>Designed in your brand</h3><p>Your colours, a serif close to your site and your own product photos. Everything is laid out in Figma first, so you approve the look before it goes live.</p></div>
-  <div><h3>Ready for Klaviyo</h3><p>600px templates that read well on phones, with first name, coupon code, cart items and unsubscribe already set up. I can adapt them to Squarespace Email if you prefer to stay there.</p></div>
-  <div><h3>Emails that sell</h3><p>A welcome with your offer and bestsellers up front, a cart reminder that brings people back, and a campaign layout you can reuse every month.</p></div>
+<section><div class="in">
+ <div class="lab">What I would do</div>
+ <h2>Design it, mark it, hand it over ready.</h2>
+ <div class="g3">
+  <div class="box"><div class="num">01</div><h3>Designed in your brand</h3><p>Your photos, your colors and your voice, in Figma, so you approve every detail.</p></div>
+  <div class="box"><div class="num">02</div><h3>Ready for Klaviyo</h3><p>600px wide, one font family, with the coupon, cart and unsubscribe tags marked for your team.</p></div>
+  <div class="box"><div class="num">03</div><h3>The result you want</h3><p>More new subscribers placing a first order, from the list you already have.</p></div>
  </div>
 </div></section>
 
 <style>
-.price{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center}
-.big{font:700 clamp(64px,9vw,104px)/1 'Cormorant Garamond',Georgia,serif;margin:6px 0 10px;color:var(--acc)}
-.price ul{margin:0;padding:0;list-style:none}
-.price li{padding:14px 0;border-bottom:1px solid var(--blush)}
-.next{background:var(--blush);border-radius:28px;padding:44px;margin-top:56px;text-align:center}
-.next h2{font-size:clamp(34px,4vw,46px)}
-.next p{max-width:34em;margin:0 auto 22px}
-.contact{font-size:15px;margin-top:22px}
-@media(max-width:860px){.price{grid-template-columns:1fr}.next{padding:30px 22px}}
+.price{max-width:460px}
+.price .big{font-size:44px;font-weight:300;letter-spacing:-.03em;margin:0 0 6px}
+.price ul{list-style:none;margin:18px 0 0;padding:0}
+.price li{border-top:1px solid var(--line);padding:10px 0;color:var(--mute);font-size:15px}
 </style>
 <section><div class="in">
- <div class="price">
-  <div><h2 class="h2">Investment</h2><p class="big">CA$ 400</p><p>One fixed price for the three emails.</p></div>
-  <ul><li>Welcome, campaign and abandoned cart emails</li><li>Ready in 5 business days</li><li>2 rounds of changes included</li><li>50% to start, 50% on delivery</li></ul>
- </div>
- <div class="next">
-  <h2>Like what you see?</h2>
-  <p>Just reply to my message and we'll take it from there. A quick 15 minute chat or everything by email, whatever is easier for you.</p>
-  <a class="btn" href="mailto:cunhagiih18@gmail.com?subject=Nutritious%20emails">Reply by email</a>
-  <p class="contact">Gisele Cunha · cunhagiih18@gmail.com</p>
- </div>
+ <div class="lab">Investment</div>
+ <h2>One fixed price.</h2>
+ <div class="box price"><p class="big">CA$ 400</p><p style="color:var(--mute)">Three emails, delivered in 5 business days.</p>
+  <ul><li>Designed in Figma, ready for your team to build in Klaviyo</li><li>Your product photos and your brand colors</li><li>Two rounds of changes</li><li>50% to start, 50% on delivery</li></ul></div>
 </div></section>
+
+<style>
+.end{background:#111;color:#fff;text-align:center;padding:80px 20px}
+.end img{height:34px;filter:invert(1);margin-bottom:26px}
+.end .lab{color:#bbb}
+.end h2{margin-bottom:18px}
+.end p{color:#ccc;font-size:17px;margin-bottom:28px}
+.end a{display:inline-block;background:#fff;color:#111;padding:14px 30px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;text-decoration:none}
+.end small{display:block;margin-top:22px;color:#999;font-size:13px}
+</style>
+<footer class="end">
+ <img src="https://images.squarespace-cdn.com/content/v1/664d107f0f08e5667645796f/1716326536009-JO38E8B1L8MC4SQ1LMG4/Nutritious+Skincare+logo+PNG.png?format=500w" alt="Nutritious Skincare">
+ <div class="lab">Next step</div>
+ <h2>The three emails are ready to show.</h2>
+ <p>If you want them in your inbox flows,<br>reply and we talk for 15 minutes.</p>
+ <a href="mailto:cunhagiih18@gmail.com?subject=Nutritious%20emails">Talk for 15 minutes</a>
+ <small>Gisele Cunha · cunhagiih18@gmail.com</small>
+</footer>
 
 <script>
 {
-const E=[
- {f:"welcome",t:"Welcome",d:"Sent the moment someone joins your list."},
- {f:"campaign",t:"Campaign",d:"A monthly send. This one features The Double Cleanse."},
- {f:"cart",t:"Abandoned cart",d:"Sent a few hours after someone leaves a cart."}
-];
+const E=[["welcome","01 · Welcome","Your offer, your story and your best sellers."],["campaign","02 · Campaign","The Double Cleanse, and how to use it."],["cart","03 · Abandoned cart","The cart, and the reasons to finish."]];
 const C=[
- ["Welcome","Two emails arrive in the same minute. One greets the reader as \"Subscriber\" and the other sits on a bright green background that isn't part of your brand.","One welcome email: your offer in the first screen, Tania's note, FIRST10 in a clear box and three bestsellers to start with.","New subscribers see the offer and a product to buy right away, in a look that matches your website."],
- ["Campaign","I haven't received a campaign yet, so this is a model for your next send.","A reusable layout built around one set, shown step by step, with a lower-price option for people who aren't ready yet.","A template you can fill every month without starting from zero."],
- ["Abandoned cart","I couldn't test this flow from the outside, so I can't tell if it's running today.","A short reminder with the product photo, the price, one big button back to the cart and a review for reassurance.","Brings back people who were one click away from buying."]
-];
-document.getElementById("stack").innerHTML=E.map(e=>`<div class="mini"><div class="sc"><iframe src="emails/${e.f}.html" title="${e.t}" scrolling="no"></iframe></div></div>`).join("");
-document.getElementById("cards").innerHTML=E.map(e=>`<div class="card"><div class="view" tabindex="0"><div class="sc"><iframe src="emails/${e.f}.html" title="${e.t} email" scrolling="no"></iframe></div></div><h3>${e.t}</h3><p>${e.d}</p></div>`).join("");
-document.getElementById("ch").innerHTML=C.map(c=>`<div class="row"><h3>${c[0]}</h3><div><b>Today</b><p>${c[1]}</p></div><div><b>The redesign</b><p>${c[2]}</p></div><div><b>Expected result</b><p>${c[3]}</p></div></div>`).join("");
-const boxes=[...document.querySelectorAll(".mini,.view")];
-function fit(){boxes.forEach(b=>{const sc=b.querySelector(".sc"),fr=sc.querySelector("iframe");let h=fr.dataset.h|0;try{h=fr.contentDocument.documentElement.scrollHeight;fr.dataset.h=h}catch(e){}if(!h)return;fr.style.height=h+"px";const s=b.clientWidth/600;b.dataset.s=s;b.dataset.max=Math.max(0,h*s-b.clientHeight);sc.style.transform=`translateY(${b.classList.contains("on")?-b.dataset.max:0}px) scale(${s})`})}
-boxes.forEach(b=>{b.querySelector("iframe").addEventListener("load",fit);if(b.classList.contains("view")){const on=v=>{b.classList.toggle("on",v);fit()};b.addEventListener("mouseenter",()=>on(true));b.addEventListener("mouseleave",()=>on(false));b.addEventListener("click",()=>on(!b.classList.contains("on")))}});
+["01 · Welcome","Two emails land in the same minute. One says \"Nice to meet you, Subscriber\", the other sits on a bright green background.","One email: FIRST10 in the first screen, Tania's note and three best sellers with price.","The offer is seen right away, and the first click lands on a product."],
+["02 · Campaign","I haven't received a campaign yet, so this is a model for your next send.","One set explained step by step, with a sample set for people who aren't ready yet.","Readers learn why to buy, not only how much they save."],
+["03 · Abandoned cart","I couldn't test this flow from the outside, so it may not be running today.","The product, the price, one button back to the cart and a real review.","Brings back people who were one click away from buying."]];
+document.getElementById("cards").innerHTML=E.map(e=>`<div class="card"><div class="view"><div class="sc"><iframe src="emails/${e[0]}.html" title="${e[1]}" scrolling="no"></iframe></div></div><h3>${e[1]}</h3><p>${e[2]}</p></div>`).join("");
+document.getElementById("ch").innerHTML=C.map(c=>`<div class="ch"><div class="p"><div class="num">${c[0].toUpperCase()}</div><div class="row"><div class="k">Today</div><p class="t">${c[1]}</p></div><div class="row"><div class="k">The redesign</div><p class="t">${c[2]}</p></div></div><div class="r"><div class="k">Expected result</div><p>${c[3]}</p></div></div>`).join("");
+const V=[...document.querySelectorAll(".view")];
+function fit(){V.forEach(v=>{const sc=v.firstChild,f=sc.firstChild;let h=0;try{h=f.contentDocument.documentElement.scrollHeight}catch(e){}if(!h)return;f.style.height=h+"px";const s=v.clientWidth/600,m=Math.max(0,h*s-v.clientHeight);sc.style.transform=`translateY(${v.classList.contains("on")?-m:0}px) scale(${s})`})}
+V.forEach(v=>{v.firstChild.firstChild.addEventListener("load",fit);v.addEventListener("mouseenter",()=>{v.classList.add("on");fit()});v.addEventListener("mouseleave",()=>{v.classList.remove("on");fit()});v.addEventListener("click",()=>{v.classList.toggle("on");fit()})});
 new ResizeObserver(fit).observe(document.body);
 }
 </script>
